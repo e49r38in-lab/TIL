@@ -72,5 +72,7 @@ git push
 | 2026-12-17 | CS · 네트워크 | [HTTP 상태코드 vs 브라우저 네트워크 에러코드(-105)](03-CS-Network-DB/2026-12-17-http-status-vs-network-error.md) |
 | 2026-12-17 | CS · 데이터베이스 | [인덱스·실행계획·조인](03-CS-Network-DB/2026-12-17-db-index-explain-join.md) |
 | 2026-12-17 | CS · 로드맵 | [CS 4과목 실전 보완 로드맵·체크리스트](03-CS-Network-DB/README.md) |
+| 2026-12-18 | CS · 데이터베이스 | [EXPLAIN 읽는 순서와 '인덱스가 안 타는' 3함정 — 20만 건 재현](03-CS-Network-DB/2026-12-18-explain-reading-order-index-traps.md) |
+| 2026-12-19 | CS · 데이터베이스 | [N+1 쿼리 — 로그로 찾고 fetch join·@EntityGraph·배치 페이징으로 고치기](03-CS-Network-DB/2026-12-19-n-plus-one-query-diagnosis-fix.md) |
 
 > 새 기록을 추가하면 위 표에 한 줄씩 덧붙입니다. 표는 "무엇을 언제 다뤘는지" 찾는 용도입니다.

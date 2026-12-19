@@ -120,7 +120,7 @@
 - [ ] `EXPLAIN`의 `type`·`rows`·`Extra` 읽기 ✅ ([노트](2026-12-17-db-index-explain-join.md), [12/18 재현](2026-12-18-explain-reading-order-index-traps.md))
 - [ ] 조인 3종(Nested Loop·Hash·Sort-Merge)과 선택 기준
 - [ ] 트랜잭션 ACID, 격리수준 4단계에서 생기는 이상현상
-- [ ] N+1이 생기는 이유와 해결(IN 집계·fetch join) — mymatzip 사례
+- [ ] N+1이 생기는 이유와 해결(fetch join·`@EntityGraph`·배치 페이징) — [학습 노트](2026-12-19-n-plus-one-query-diagnosis-fix.md) (읽은 글 기반 · 내 코드 측정 전)
 - [ ] 공유락·배타락, 데드락 재현과 회피
 
 ---
@@ -155,5 +155,6 @@
 - [x] `03-CS-Network-DB` 로드맵·체크리스트 만들기 (이 문서)
 - [x] DB 인덱스·실행계획 노트 1건
 - [x] 12/18: EXPLAIN 읽는 순서 + 인덱스 안 타는 3함정 20만 건 재현 노트 1건
+- [x] 12/19: N+1 쿼리 진단·해결 노트 1건 (`atlas-shop` 엔티티 확인, 쿼리 수 측정은 다음)
 - [ ] 2주차: TCP handshake 노트 1건 (정처기 5과목 '정보시스템 구축관리'와 함께)
 - [ ] 다음 프로젝트 커밋 1건에 개념 1개 적용하고 커밋 메시지에 개념명 남기기
