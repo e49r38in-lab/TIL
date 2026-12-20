@@ -1,7 +1,7 @@
 # TIL — Today I Learned
 
 매일 하나씩, 배운 것을 기록하는 저장소입니다.
-정보처리기사 필기 · Java/Spring Boot · CS(네트워크/DB) · TOEIC 네 갈래를 오가며
+정보처리기사 필기 · Java/Spring Boot · CS(네트워크/DB) · AI/LLM · TOEIC 다섯 갈래를 오가며
 **하루 1커밋**을 목표로 합니다. 거창한 정리보다 "오늘 이해한 것 한 가지"를 남기는 데 목적이 있습니다.
 
 - 저장소 시작일: 2026-12-17
@@ -28,6 +28,7 @@ TIL/
 ├── 02-Java-SpringBoot/   # Java 문법, Spring/Spring Boot, JPA, 테스트 (+ HTML/CSS/JS·Servlet/JSP 실습)
 ├── 03-CS-Network-DB/     # 네트워크·DB·OS·자료구조 (4과목 로드맵 → README.md)
 ├── 04-TOEIC/             # Part 5 문법·어휘, 오답 정리
+├── 05-AI-LLM/            # LLM API 연동·비용 최적화·프롬프트 설계
 ├── _templates/           # TIL 작성 템플릿
 └── INDEX.md              # 전체 기록 색인 (월별)
 ```
@@ -64,13 +65,12 @@ git commit -m "docs(정처기): 2026-12-17 모듈·결합도·응집도/Fan-In·
 git push
 ```
 
-커밋 메시지 규칙: `docs(분야): 날짜 주제` — 분야는 `정처기`, `java`, `spring`, `cs`, `toeic`, `fix` 중 하나.
+커밋 메시지 규칙: `docs(분야): 날짜 주제` — 분야는 `정처기`, `java`, `spring`, `db`, `ai`, `cs`, `toeic`, `fix` 중 하나.
 
 ## 진행 상황 (최신 15개)
 
 | 날짜 | 분야 | 기록 |
 |---|---|---|
-| 2026-10-21 | Java · Spring | [답변 수정 뒤 앵커로 돌아가기 — `#answer_id`, CommonMark, LIKE 검색](02-Java-SpringBoot/2026-10-21-answer-anchor-id-commonmark-search-like.md) |
 | 2026-10-23 | Java · Spring | [Eclipse 'An error has occurred. See the log file' 오류 — 해결을 시도한 순서](02-Java-SpringBoot/2026-10-23-eclipse-log-file-error-troubleshooting.md) |
 | 2026-10-27 | Java · Spring | [ORM과 JPA — 1차 캐시·쓰기 지연·변경 감지, MockMvc 테스트](02-Java-SpringBoot/2026-10-27-orm-jpa-first-cache-dirty-check-mockmvc.md) |
 | 2026-10-28 | Java · Spring | [FOCUS FLOW — 파이널 프로젝트 핵심 기능 5가지](02-Java-SpringBoot/2026-10-28-focus-flow-five-core-features.md) |
@@ -85,6 +85,7 @@ git push
 | 2026-12-17 | CS · DB | [HTTP 상태코드 vs 브라우저 네트워크 에러코드(-105)](03-CS-Network-DB/2026-12-17-http-status-vs-network-error.md) |
 | 2026-12-18 | CS · DB | [EXPLAIN 읽는 순서와 '인덱스가 안 타는' 3함정 — 내 손으로 재현해 보기](03-CS-Network-DB/2026-12-18-explain-reading-order-index-traps.md) |
 | 2026-12-19 | CS · DB | [N+1 쿼리 — 로그로 찾고, fetch join · @EntityGraph · 배치 페이징으로 고치기](03-CS-Network-DB/2026-12-19-n-plus-one-query-diagnosis-fix.md) |
+| 2026-12-20 | AI · LLM | [LLM API 비용 절감 — 토큰 계측부터 프롬프트 캐싱 · 모델 라우팅 · 배치 API까지](05-AI-LLM/2026-12-20-llm-api-cost-caching-model-routing-batch.md) |
 
 > 전체 기록은 [INDEX.md](INDEX.md)에 월별로 정리했습니다.
 > 복원한 과거 기록은 각 파일 맨 아래 `출처 · 근거`에 원본(Notion 페이지 · Google Drive 파일 · 티스토리 글)을 적어 두었습니다.
