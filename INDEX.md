@@ -62,4 +62,5 @@ Notion · Google Drive · 티스토리에 **실제 날짜가 남아 있는 기�
 | 2026-12-18 | CS · DB | [EXPLAIN 읽는 순서와 '인덱스가 안 타는' 3함정 — 내 손으로 재현해 보기](03-CS-Network-DB/2026-12-18-explain-reading-order-index-traps.md) |
 | 2026-12-19 | CS · DB | [N+1 쿼리 — 로그로 찾고, fetch join · @EntityGraph · 배치 페이징으로 고치기](03-CS-Network-DB/2026-12-19-n-plus-one-query-diagnosis-fix.md) |
 | 2026-12-20 | AI · LLM | [LLM API 비용 절감 — 토큰 계측부터 프롬프트 캐싱 · 모델 라우팅 · 배치 API까지](05-AI-LLM/2026-12-20-llm-api-cost-caching-model-routing-batch.md) |
+| 2026-12-21 | DevOps · Kubernetes | [오토스케일링이 안 늘어난다 — HPA가 0%를 보는 이유와 requests · Metrics Server 설정](06-DevOps-Kubernetes/2026-12-21-hpa-0-percent-requests-metrics-server.md) |
 
