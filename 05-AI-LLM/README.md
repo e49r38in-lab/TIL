@@ -18,5 +18,6 @@ LLM을 **백엔드에 붙여 운영할 때** 필요한 기록을 모읍니다. �
 | 날짜 | 기록 |
 |---|---|
 | 2026-12-20 | [LLM API 비용 절감 — 토큰 계측부터 프롬프트 캐싱 · 모델 라우팅 · 배치 API까지](2026-12-20-llm-api-cost-caching-model-routing-batch.md) |
+| 2026-12-26 | [LLM 스트리밍이 중간에 멈출 때 — SSE 응답 헤더·nginx 프록시 버퍼링·타임아웃 점검 순서](2026-12-26-llm-streaming-sse-proxy-buffering-timeout.md) |
 
 > 파일 이름: `YYYY-MM-DD-주제-키워드.md` · 템플릿: [`../_templates/til-template.md`](../_templates/til-template.md)
